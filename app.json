@@ -32,6 +32,15 @@
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 76
         }
+      ],
+      "expo-sqlite",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "ConstruMas necesita acceso a tus fotos para agregar imágenes a tus publicaciones.",
+          "cameraPermission": "ConstruMas necesita la cámara para fotografiar los materiales que publicas.",
+          "microphonePermission": false
+        }
       ]
     ],
     "experiments": {

@@ -41,3 +41,14 @@ example
 # generated native folders
 /ios
 /android
+
+# env files (all)
+.env
+.env*
+
+# local docs / agent skills (not versioned)
+Design.md
+clean.md
+solid.md
+.claude/
+skills-lock.json
